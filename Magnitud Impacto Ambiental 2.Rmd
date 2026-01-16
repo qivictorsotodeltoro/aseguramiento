@@ -1,0 +1,432 @@
+---
+title: "¿Aseguramiento de Calidad para la Sostenibilidad?"
+author: "Q.I. Víctor Soto Del Toro"
+date: "`r Sys.Date()`"
+output:
+  html_document:
+    toc: true
+    toc_depth: 2
+    number_sections: true
+---
+
+# Introducción
+
+Durante décadas, los sistemas de Aseguramiento de la Calidad han desarrollado metodologías sólidas para validar procesos de transformación, métodos analíticos y sistemas de medición.
+
+Gracias a ello, hoy es posible tomar decisiones operativas basadas en evidencia cuantitativa, con criterios estadísticos claros y defendibles.
+
+Sin embargo, existe un dominio que históricamente ha permanecido fuera del alcance de estas validaciones formales: los datos de desempeño ambiental.
+
+Con la integración de la sostenibilidad como eje explícito de la gestión de calidad (ISO 9001:2026), esta separación deja de ser aceptable. Este mismo enfoque se refuerza desde la infraestructura institucional de la calidad: la Ley de Infraestructura de la Calidad reconoce explícitamente al medio ambiente como parte de su ámbito de competencia, y la norma internacional de información de sostenibilidad IFRS S2 establece la obligación de validar los datos que describen el progreso y desempeño ambiental. Todo ello es congruente porque emana desde la ONU y los ODS.
+
+Estos instrumentos no son los únicos. Existen más, pero no imponen únicamente requisitos regulatorios, sino que hacen algo diferente: **alinean el desempeño ambiental con la cultura de la calidad y su enfoque basado en desempeño y evidencia.**
+
+En este contexto, la pregunta ya no es si el desempeño ambiental y los datos que lo describen deberían validarse.
+
+En una economía regulada, las políticas de sostenibilidad han dejado de ser opcionales, y su ausencia se traduce directamente en pérdida de competitividad y aumento del riesgo.
+
+La razón es simple.
+
+Durante años, competir por precio, calidad y servicio fue suficiente.
+
+Hoy, ya no lo es.
+
+El valor adicional que clientes, reguladores y cadenas de suministro esperan es la **capacidad demostrable de gestionar impactos ambientales de manera confiable**. No basta con declarar intenciones ni publicar contenido verde: es necesario **sustentar decisiones con evidencia técnica verificable y auditable porque la sostenibilidad hoy es parte de la mejora continua**.
+
+Esto conduce a la pregunta central:
+
+> **¿Cómo se definen, cuantifican y validan científicamente la magnitud, la reducción y el control del impacto ambiental, de manera compatible con los criterios formales del Aseguramiento de la Calidad?**
+
+------------------------------------------------------------------------
+
+# El concepto central: magnitud estimada del impacto ambiental
+
+Toda actividad económica genera bienes, servicios y satisfactores indispensables para la sociedad.
+
+De manera inevitable, esos procesos también producen efectos adversos sobre el ambiente que no pueden eliminarse por completo, pero que **sí pueden cuantificarse, controlarse y mitigarse**.
+
+Contrario a lo que aún sostienen algunos enfoques tradicionales del ámbito ambiental, desde un punto de vista estrictamente científico un impacto ambiental **no es**:
+
+-   una opinión experta,
+
+-   un indicador aislado,
+
+-   un promedio puntual,
+
+-   un total agregado anual, ni
+
+-   una calificación cualitativa (por ejemplo, matrices tipo Leopold).
+
+Un impacto ambiental es, en esencia, la manifestación de una **variable aleatoria asociada a un proceso de transformación físico, químico o biológico**. Es una cantidad física inevitable cuya magnitud:
+
+-   exhibe **incertidumbre metrológicamente estimable**, y
+
+-   presenta una variabilidad cuyo comportamiento puede **representarse mediante distribuciones de probabilidad**.
+
+En este sentido, la **magnitud del impacto ambiental** de una variable no es un valor único, sino una **estimación cuantitativa acompañada explícitamente de su incertidumbre**.
+
+Ese par (estimación e incertidumbre) es lo que comunica, de manera objetiva, el nivel de daño potencial del proceso hacia el ambiente.
+
+¿Cómo puede entenderse esto de forma simple?
+
+Los ejemplos son numerosos.
+
+Considérese una descarga contaminante a un cuerpo de agua.
+
+En este caso, la magnitud del impacto ambiental está asociada a la **masa total del contaminante de interés liberada al ambiente durante un intervalo de tiempo definido**.
+
+Dicha masa **no es directamente medible**.
+
+No es posible recolectar la totalidad del contaminante presente en el agua descargada y pesarlo en una balanza. Si ello fuera posible, la descarga estaría libre de ese contaminante, lo cual, como es bien sabido, nunca ocurre.
+
+Por esta razón, la masa del contaminante **no puede conocerse de manera directa**.
+
+El único mecanismo científicamente válido para acceder a ella es **estimarla de forma objetiva y formal**, a partir de magnitudes medibles como concentraciones, caudales y tiempos de descarga.
+
+Este proceso conduce necesariamente a la construcción de **intervalos de confianza**, que expresan explícitamente la incertidumbre asociada a la magnitud estimada del impacto ambiental.
+
+------------------------------------------------------------------------
+
+# Definición algebraica mínima del impacto ambiental en descargas de agua
+
+Para una corriente contaminante descargada a un cuerpo de agua, la **magnitud del impacto ambiental** puede definirse algebraicamente como la masa total del contaminante, liberada durante un intervalo de tiempo:
+
+$$
+M = \int_{t_0}^{t_1} C(t)\, Q(t)\, dt
+$$
+
+En condiciones reales de operación, donde las variables se observan de forma discreta, esta expresión se aproxima mediante una suma finita:
+
+$$
+M \approx \sum_{i=1}^{n} C_i \cdot Q_i \cdot \Delta t_i
+$$
+
+donde:
+
+-    $M$ es la masa total del contaminante descargado,
+
+-    $C$ es la concentración medida del contaminante en el instante $i$
+
+-   $Q$ es el caudal de la corriente en el mismo instante,
+
+-   $\Delta t$​ es el intervalo de tiempo asociado a cada medición, y
+
+-   $n$ es el número total de observaciones disponibles.
+
+Hasta este punto, desde un **enfoque metodológico**, el planteamiento es correcto y ampliamente aceptado en reportes regulatorios, cédulas de operación y evaluaciones ambientales convencionales.
+
+Sin embargo, desde la perspectiva del **Aseguramiento de la Calidad**, esta formulación aún es **insuficiente**.
+
+La expresión anterior define **cómo calcular una estimación puntual** de la masa descargada, pero **no define la calidad metrológica de dicha estimación**, ni permite evaluar la confiabilidad de la decisión que se derive de ella.
+
+En términos estrictos de validación, el valor $M$ así calculado **no es todavía una magnitud validada**, sino únicamente un resultado numérico sin caracterización de su incertidumbre.
+
+------------------------------------------------------------------------
+
+# La condición que hace al resultado estadísticamente válido: la incertidumbre
+
+En los sistemas de **Aseguramiento de la Calidad**, una magnitud **no puede declararse como validada** si antes su **incertidumbre** no se ha caracterizado formalmente.
+
+Este principio es universal: aplica a procesos productivos, métodos analíticos, sistemas de medición y (por extensión inevitable) **a cualquier magnitud utilizada para tomar decisiones operativas o estratégicas.**
+
+Retomando el ejemplo de la estimación de la masa total de un contaminante descargado a un cuerpo de agua, la **magnitud real del impacto ambiental** no es un valor puntual calculado mediante una suma o un promedio, sino la expresión completa de la magnitud **junto con su incertidumbre asociada**:
+
+$$
+M \pm u(M)
+$$
+
+o, de manera más rigurosa desde el punto de vista metrológico:
+
+$$
+M \in [M_{\min}, M_{\max}]
+\quad \text{con un nivel de confianza o probabilidad asociada}
+$$
+
+Sin esta expresión explícita:
+
+-   no existe una evaluación cuantitativa del riesgo,
+
+-   no existe control estadístico del desempeño ambiental,
+
+-   no existe evidencia objetiva y defendible de mejora o deterioro ambiental,
+
+-   solo existe **narrativa**.
+
+En otras palabras, sin la cuantificación de la incertidumbre asociada a la masa total estimada del contaminante, **no es posible conocer, y mucho menos validar**, la magnitud del impacto ambiental generado por un proceso.
+
+Y ahora que la sostenibilidad se ha integrado explícitamente como un eje de la gestión de la calidad, la pregunta deja de ser técnica y se vuelve inevitable:
+
+**¿Puede el Aseguramiento de la Calidad prescindir de esta información, [sin contradecir sus propios principios?]{.underline}**
+
+------------------------------------------------------------------------
+
+# Propagación de la incertidumbre aplicada a datos de desempeño ambiental
+
+En una **economía regulada**, la estimación de incertidumbres a partir de datos de medición **no es un ejercicio opcional**.
+
+Es una condición necesaria para que cualquier resultado pueda considerarse válido, auditable y defendible dentro de un sistema de Aseguramiento de la Calidad.
+
+Siguiendo con el ejemplo de la estimación de la masa total de un contaminante presente en una descarga de agua, el planteamiento físico es directo: la masa descargada en un intervalo de tiempo resulta del producto entre la concentración del contaminante y el caudal del agua:
+
+$$
+M = C \cdot Q
+$$
+
+Esta expresión describe **únicamente un resultado puntual**.
+
+Por sí sola, no proporciona información alguna sobre:
+
+-   la variabilidad esperada,
+
+-   el rango plausible del impacto,
+
+-   ni el riesgo asociado a la estimación.
+
+Para ello, es indispensable **propagar la incertidumbre** desde las variables de entrada hacia la magnitud de interés.
+
+Tomando como referencia el *Suplemento 1 de la Guía para la Expresión de la Incertidumbre en Medición (GUM)*, cuando la masa se expresa como el producto de dos variables independientes, la incertidumbre combinada se obtiene mediante:
+
+$$
+\left(\frac{u(M)}{M}\right)^2 =
+\left(\frac{u(C)}{C}\right)^2 +
+\left(\frac{u(Q)}{Q}\right)^2
+$$
+
+Este resultado, aparentemente simple, impone **condiciones operativas muy claras**:
+
+1.  **Sin suficientes datos de concentración y caudal, no es posible validar el impacto ambiental.**\
+    No puede estimarse incertidumbre sin caracterizar la variabilidad real de las variables de entrada.
+
+2.  **Este enfoque asume implícitamente que las variables de entrada siguen distribuciones gaussianas.**
+
+Esta última condición [**es crítica.**]{.underline}
+
+La expresión anterior pertenece a la escuela de las **estimaciones paramétricas**, en la cual se asume que la forma de las distribuciones de probabilidad es conocida y, típicamente, normal.
+
+Bajo este supuesto, la propagación de la incertidumbre puede resolverse analíticamente.
+
+Sin embargo, en la práctica ambiental este supuesto **rara vez se cumple**.
+
+Los datos ambientales reales suelen presentar:
+
+-   distribuciones asimétricas,
+
+-   múltiples modas,
+
+-   valores extremos frecuentes,
+
+-   límites de detección,
+
+-   autocorrelación temporal,
+
+-   dependencias entre variables.
+
+Forzar modelos gaussianos sobre este tipo de datos no es una simplificación inocente: **es una violación directa de los supuestos del modelo**.
+
+Por esta razón, en la [**Ciencia de Datos Ambientales**]{.underline} se recurre ampliamente a [**métodos no paramétricos**]{.underline}, los cuales evitan imponer supuestos fuertes sobre la forma de las distribuciones y permiten describir sistemas complejos de manera más fiel.
+
+Y aquí ocurre el punto clave:
+
+Cuando las distribuciones de las variables de entrada **no pueden describirse adecuadamente mediante modelos gaussianos**, pero aun así es necesario estimar la incertidumbre de una magnitud no directamente medible, la vía analítica resulta inaplicable porque **la ley de propagación de incertidumbre deja de ser válida**.
+
+En ese escenario (**que no es la excepción sino la norma cotidiana en datos ambientales**) el propio *Suplemento 1 de la GUM / JCGM* define y establece el camino correcto:
+
+> 
+>
+> **La propagación de distribuciones mediante simulación Monte Carlo.**
+
+No como una técnica avanzada u opcional, sino como **la extensión natural y formal del Aseguramiento de la Calidad cuando los supuestos paramétricos no se cumplen**.
+
+# Sistemas complejos, análisis no paramétrico, propagación de distribuciones y simulación Monte Carlo
+
+En condiciones reales de operación, los sistemas ambientales **no se comportan como sistemas simples ni idealizados**.
+
+Las corrientes, emisiones y descargas reflejan procesos físicos, químicos y operativos que interactúan de forma simultánea y no lineal.
+
+Por ello, los datos ambientales presentan de manera sistemática:
+
+-   distribuciones no normales,
+
+-   autocorrelación temporal,
+
+-   censura por límites de detección,
+
+-   dependencia entre variables.
+
+Estas características **no son errores ni anomalías**. Son la expresión natural de sistemas complejos.
+
+Desde la perspectiva del Aseguramiento de la Calidad, esto tiene una implicación directa:
+
+> 
+>
+> **Un método estadístico deja de ser válido cuando sus supuestos no se cumplen, aunque el cálculo sea algebraicamente correcto.**
+
+## El límite del enfoque paramétrico
+
+La propagación analítica clásica de la incertidumbre requiere supuestos claros:
+
+-   normalidad,
+
+-   independencia,
+
+-   relaciones aproximadamente lineales,
+
+-   varianzas estables.
+
+En datos ambientales reales, estos supuestos **raramente se satisfacen de forma simultánea**.\
+Forzarlos no simplifica el problema: **distorsiona la evaluación del riesgo**.
+
+Desde la lógica de QA, esto sería equivalente a validar un método **fuera de su dominio de aplicación**, algo inaceptable en:
+
+-   métodos analíticos,
+
+-   sistemas de medición,
+
+-   procesos productivos.
+
+El dominio ambiental **no es una excepción**.
+
+## Del análisis no paramétrico a la validación
+
+El análisis no paramétrico es útil para describir datos ambientales sin imponer formas funcionales. Sin embargo, **describir variabilidad no equivale a validarla**.
+
+La pregunta clave para QA no es cómo se distribuyen los datos, sino:
+
+> 
+>
+> **¿Cómo se propaga esa variabilidad hacia una magnitud derivada que no puede medirse directamente?**
+
+Aquí es donde el análisis descriptivo deja de ser suficiente y la validación comienza.
+
+## Propagación de distribuciones y simulación Monte Carlo
+
+Cuando las variables de entrada no siguen distribuciones gaussianas, la única forma científicamente coherente de estimar la incertidumbre es **propagar las distribuciones completas**, no solo promedios o varianzas.
+
+Este principio está formalmente establecido en el *Suplemento 1 de la Guía para la Expresión de la Incertidumbre en Medición (JCGM 101:2008)*.
+
+Aplicado a la estimación del impacto ambiental:
+
+$$
+\{ \boldsymbol{M^{(k)}} \}_{k=1}^{N}
+=
+\left\{
+\sum_{i=1}^{n} \boldsymbol{C_i^{(k)} \, Q_i^{(k)} \, \Delta t_i}
+\right\}
+$$
+
+Donde:
+
+-   cada $C_i^{(k)}$​ y $Q_i^{(k)}$​ es una realización aleatoria consistente con los datos observados,
+
+Cada simulación representa una condición plausible del sistema, preservando:
+
+-   variabilidad real,
+
+-   dependencias,
+
+-   restricciones físicas.
+
+$k$ es el número de realizaciones durante la simulación y en la mayoría de los casos son **10´000 iteraciones**. [En el caso particular de variables relacionadas]{.underline}, [**debe tomarse la precaución de que la simulación Monte Carlo no ignore dicha correlación.**]{.underline}
+
+## El cambio de categoría: de reporte a validación
+
+El resultado **ya no es un número**.
+
+Es una **distribución de probabilidad del impacto ambiental**, lo que permite:
+
+-   intervalos de confianza con significado físico,
+
+-   probabilidades de excedencia,
+
+-   escenarios de peor caso,
+
+-   evaluación explícita del riesgo.
+
+Desde el escritorio de QA, el cambio de la sostenibilidad y EHS es estructural porque el desempeño ambiental, bajo el enfoque de datos validados, ahora significa otra cosa:
+
+> 
+>
+> **Se pasa de reportar KPIs artificiales, a validar magnitudes de contaminación e impacto ambiental [bajo incertidumbre.]{.underline}**
+
+## Monte Carlo no es opcional
+
+En el dominio ambiental, la simulación Monte Carlo **no es una técnica avanzada** ni un refinamiento académico.
+
+Es la consecuencia lógica de trabajar con:
+
+-   sistemas complejos,
+
+-   datos no gaussianos,
+
+-   magnitudes no directamente medibles,
+
+-   decisiones con impacto público.
+
+Cuando los supuestos del método analítico no son defendibles, **la validación no se detiene**.\
+Debe continuar. Únicamente cambia de forma.
+
+Y para el caso particular de datos de desempeño ambiental que no cumplen supuestos gaussianos, [**el método correcto es Monte Carlo (bootstrap)**]{.underline}, conforme al marco metrológico vigente.
+
+# El criterio operativo de QA
+
+Desde el Aseguramiento de la Calidad, el criterio es inequívoco:
+
+-   **Valor puntual → reporte**
+
+-   **Rango con probabilidad → validación**
+
+Un sistema ambiental solo puede considerarse bajo control cuando:
+
+-   la magnitud del impacto se expresa como distribución,
+
+-   su incertidumbre es conocida,
+
+-   el riesgo es cuantificable.
+
+Todo lo demás es reportería descriptiva.
+
+**Si no contiene expresión correcta de la incertidumbre, no es control estadístico del desempeño ambiental:** [**es reporte descriptivo.**]{.underline}
+
+# Convergencia entre calidad y medio ambiente
+
+Con la integración de la sostenibilidad al sistema de calidad:
+
+-   el impacto ambiental se convierte en una magnitud,
+
+-   toda magnitud exhibe incertidumbre,
+
+-   la incertidumbre habilita el control.
+
+Este es el punto donde inicia el **plan de** **validación ambiental real**.
+
+**Las preguntas son:**
+
+1.  **Para su organización y para usted, ¿es esto un problema relevante?**
+2.  **¿O están cómodos con su situación actual?**
+
+# Posicionamiento de Analítica Sostenible
+
+El **Sistema de Servicios Estocásticos de Analítica Sostenible** aplica sin excepciones los principios ya aceptados por la metrología y el Aseguramiento de la Calidad:
+
+-   definición algebraica del impacto,
+
+-   evaluación estadística de los datos,
+
+-   propagación analítica cuando los supuestos son defendibles,
+
+-   simulación Monte Carlo conforme al JCGM 101 cuando no lo son,
+
+-   expresión final como distribución con incertidumbre cuantificada.
+
+No introducimos nuevos criterios.
+
+Lo único que hacemos es, por primera vez, aplicar correctamente los criterios existentes donde nunca antes se habían aplicado.
+
+# Conclusión
+
+La sostenibilidad sin validación estadística no es control.\
+Es narrativa expuesta al **riesgo de greenwashing.**
+
+Y la gestión de calidad no se basa en narrativas, sino en **evidencia defendible bajo incertidumbre**.
+
+**Analítica Sostenible -** *Los datos no se analizan. Se interrogan.*
