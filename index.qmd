@@ -81,11 +81,21 @@ Gracias a ello, hoy es posible tomar decisiones operativas basadas en evidencia 
 
 Sin embargo, como ya hemos señalado, existe un dominio que históricamente ha permanecido fuera del alcance de estas validaciones formales y que, hasta donde el autor sabe, nunca ha desarrollado metodologías basadas en estimaciones formales de incertidumbre: **los datos de desempeño ambiental.**
 
-Con la integración explícita de la sostenibilidad como eje de la gestión de la calidad (ISO 9001:2026), esta separación deja de ser aceptable. Este mismo enfoque se refuerza desde la infraestructura institucional de la calidad. En México, la Ley de Infraestructura de la Calidad reconoce explícitamente al medio ambiente como parte de su ámbito de competencia, y la norma internacional de información de sostenibilidad IFRS S2 ahora obliga a las entidades reportantes de estados financieros, a sustentar científicamente los datos que describen el progreso y desempeño ambiental de sus proyectos.
+Con la integración explícita de la sostenibilidad como eje de la gestión de la calidad (ISO 9001:2026), esta separación deja de ser aceptable.
 
-Estos instrumentos administrativos no son los únicos. Existen más. Pero su relevancia no radica únicamente en que imponen requisitos regulatorios, sino en que hacen algo distinto: alinean el progreso ambiental con la cultura de la calidad y su enfoque auditable, basado en desempeño cuantitativo y evidencia analítica.
+Este mismo enfoque, aseguramiento de calidad aplicada al medio ambiente se refuerza desde la infraestructura institucional de la calidad. En México, la Ley de Infraestructura de la Calidad, en su artículo X fracción VIII reconoce explícitamente al medio ambiente como parte de su ámbito de competencia.
 
-Y como bien saben los ingenieros de aseguramiento de la calidad y los profesionales de la metrología, **validar solo significa una cosa**: estimar la incertidumbre a partir de los datos de medición.
+En términos de educación y capacitación en México, el Estándar de Competencia EC 1543 publicado por la Secretaría de Educación Pública, en la página 16 de 18 señala que las personas competentes en el ámbito sostenible establecen los inidicadores de línea base para la definición y cumplimiento de objetivos. Además, en la página 18 de 18 especifica que el ciclo de Deming PDCA (plan-do-check-act) se aplique para operacionalizar las iniciativas de sostenibilidad de las empresas.
+
+La norma financiera internacional de información de sostenibilidad IFRS S2, que en esencia busca evitar el fraude y exige información de desempeño ambiental para conocer la resiliencia de las empresas, ahora obliga a las entidades reportantes de estados financieros a sustentar científicamente con métricas validadas y analisis de tendencias los datos que describen el progreso y desempeño ambiental de sus proyectos.
+
+Estos instrumentos administrativos no son los únicos. Existen más.
+
+Su intención y relevancia son claros porque no radican únicamente en que imponen requisitos regulatorios, sino en que hacen algo distinto: **todos se alinean para obtener información acerca del progreso ambiental bajo el enfoque de la cultura de la calidad**, desde luego basado en desempeño cuantitativo y evidencia analítica auditable. En una palabra: **validar**.
+
+Y como bien saben mejor que nadie tanto ingenieros de aseguramiento de la calidad como los profesionales de la metrología, **validar solo significa una cosa**: estimar la incertidumbre a partir de los datos de medición.
+
+Sin datos de medición no hay validación.
 
 Aunque a primera vista no parezca existir una conexión directa entre sostenibilidad y estimación de incertidumbre, lo que sí es incontrovertible es que **sin datos validados el progreso simplemente no existe.** En ese sentido, todo resulta congruente: la agenda sostenible emana de la ONU y de los Objetivos de Desarrollo Sostenible. Se trata de un asunto de relevancia global y no abordarlo con validación y estimación de incertidumbre no solo es anticientífico, sino que contraviene la ética profesional e incluso humana.
 
@@ -997,7 +1007,7 @@ Para cada mes $i$, la masa diaria simulada se representa como un vector:
 
 $$\mathbf{M}_{\text{día}}^{(i)}$$​ Multiplicando por el número de días del mes, $n_i$​, obtenemos el vector de masa mensual:
 
-###  $$\mathbf{M}_{\text{mes}}^{(i)} = n_i \cdot \mathbf{M}_{\text{día}}^{(i)}$$​ **Acumulación en 6 meses**
+### $$\mathbf{M}_{\text{mes}}^{(i)} = n_i \cdot \mathbf{M}_{\text{día}}^{(i)}$$​ **Acumulación en 6 meses**
 
 Como todos los vectores tienen la misma longitud $K$, la masa total del período de 6 meses se obtiene por simple suma vectorial:
 
@@ -1083,8 +1093,6 @@ La regla es simple y no admite negociación: independientemente del campo de esp
 
 Una objeción que el autor ha escuchado más de una vez es:
 
-> 
->
 > “*Si el GUM no lo indica explícitamente, no es obligatorio*”.
 
 Ese argumento solo proviene de quien busca activamente la manera de **no** hacer las cosas. El GUM, al igual que cualquier norma, ley o guía metodológica, no necesita mencionar por nombre cada ámbito particular de aplicación. Su ámbito es universal. Por eso es exactamente al revés: **somos nosotros quienes debemos hacer que nuestro ámbito sea compatible con el GUM**, aunque no aparezca escrito con letras grandes.
